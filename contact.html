@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Lisa INEZA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="logo">Lisa INEZA</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" id="themeToggle">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>Contact</h2>
+    <p>If you'd like to reach out, please complete the form below — I'll reply as soon as possible.</p>
+
+    <form id="contact-form" class="signup-form" action="#" method="post" novalidate>
+      <input id="contact-name" name="name" type="text" placeholder="Your name" required>
+      <input id="contact-email" name="email" type="email" placeholder="Email address" required>
+      <input id="contact-address" name="address" type="text" placeholder="Your address">
+      <input id="contact-location" name="location" type="text" placeholder="Location (city/country)">
+      <textarea id="contact-message" name="message" rows="5" placeholder="Your message" required></textarea>
+      <div style="display:flex;gap:12px;align-items:center;">
+        <button id="contactSubmit" type="submit">Send Message</button>
+        <div id="contact-status" aria-live="polite" style="color:var(--text-secondary);"></div>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer wrap">© 2026 Lisa INEZA</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
